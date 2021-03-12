@@ -1,10 +1,10 @@
 # Intended features
 
-### :heavy_check_mark:  New user message
+### :heavy_check_mark: New user message
 
 When a new user joins, send the welcome/introduction message to the `#voorstellen` channel (currently done by Dyno bot).
 
-### Command: `!accept @{user}`
+### :heavy_check_mark: Command: `!accept @{user}`
 
 This command can be used to easily accept a new user onto the server. Upon receiving this command the bot will do the following:
 
@@ -21,7 +21,7 @@ This command can be used to easily accept a new user onto the server. Upon recei
   - Delete all messages prior to the earliest message sent by, or mentioning, a user who does not have the `Lid` role.
 - Send message in the `#voorstellen` channel to log the acceptance.
 
-### Help texts
+### :heavy_check_mark: Help texts
 
 Send help text on `!help`, on mention and on PM, containing available commands and functionality, and maybe some encouraging fluff text.
 
