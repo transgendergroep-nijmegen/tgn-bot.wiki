@@ -4,7 +4,7 @@
 
 When a new user joins, send the welcome/introduction message to the `#voorstellen` channel (currently done by Dyno bot).
 
-### Command: `/accept @{user}`
+### Command: `!accept @{user}`
 
 This command can be used to easily accept a new user onto the server. Upon receiving this command the bot will do the following:
 
