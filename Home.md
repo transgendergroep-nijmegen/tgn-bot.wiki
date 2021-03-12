@@ -1,6 +1,6 @@
 # Intended features
 
-### New user message
+### :heavy_check_mark:  New user message
 
 When a new user joins, send the welcome/introduction message to the `#voorstellen` channel (currently done by Dyno bot).
 
