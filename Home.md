@@ -17,7 +17,7 @@ This command can be used to easily accept a new user onto the server. Upon recei
 - Send `user` the 'access granted' private message (currently usually done by Marein), followed by a message containing the contents of all of the messages that they sent to the `#voorstellen` channel.
 - Clean the `#voorstellen` channel:
   - Delete all messages by `user` in the `#voorstellen` channel.
-  - Delete all messages prior to the earliest message by a user who does not have the `Lid` role.
+  - Delete all messages prior to the earliest message sent by, or mentioning, a user who does not have the `Lid` role.
 
 ### Remind silent user in the `#voorstellen` channel
 
