@@ -25,4 +25,6 @@ If a user in the `#voorstellen` channel, who does not have the `Lid` role, is si
 
 ### Post activity reminder on the day of the activity
 
+### Future: post signup reminders for activities that require signup
+
 ### Pronoun roles?
