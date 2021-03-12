@@ -31,7 +31,7 @@ If a user in the `#voorstellen` channel, who does not have the `Lid` role, is si
 
 ### Remove silent users from the `#voorstellen` channel
 
-If a user in the `#voorstellen` channel, who does not have the `Lid` role, is silent for a set amount of time (2 weeks?), kick this user with an appropriate kick reason message. Post a message to the channel to log this action. Then, clean the `#voorstellen` channel similar to the `!accept` command.
+If a user in the `#voorstellen` channel, who does not have the `Lid` role, is silent for a set amount of time (2 weeks?), kick this user with an appropriate kick reason message. Post a message to the channel to log this action. Delete the user's messages. Then (after processing all users), clean the `#voorstellen` channel similar to the `!accept` command.
 
 ### Post activity schedule before the start of the month
 
