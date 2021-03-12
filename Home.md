@@ -23,7 +23,7 @@ This command can be used to easily accept a new user onto the server. Upon recei
 
 ### Help texts
 
-Send elp text on `!help`, on mention and on PM, containing available commands and functionality, and maybe some encouraging fluff text.
+Send help text on `!help`, on mention and on PM, containing available commands and functionality, and maybe some encouraging fluff text.
 
 ### Remind silent user in the `#voorstellen` channel
 
