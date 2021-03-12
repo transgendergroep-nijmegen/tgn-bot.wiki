@@ -21,6 +21,10 @@ This command can be used to easily accept a new user onto the server. Upon recei
   - Delete all messages prior to the earliest message sent by, or mentioning, a user who does not have the `Lid` role.
 - Send message in the `#voorstellen` channel to log the acceptance.
 
+### Help texts
+
+Send elp text on `!help`, on mention and on PM, containing available commands and functionality, and maybe some encouraging fluff text.
+
 ### Remind silent user in the `#voorstellen` channel
 
 If a user in the `#voorstellen` channel, who does not have the `Lid` role, is silent for a set amount of time (1 week?), ask this user again to introduce themselves. Possibly do this in batches (check once per day, gather all silent users into one message). Only do this for users who have not said anything at all.
