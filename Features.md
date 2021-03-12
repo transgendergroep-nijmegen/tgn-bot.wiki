@@ -11,7 +11,7 @@ This command can be used to easily accept a new user onto the server. Upon recei
   - Command was sent in `#voorstellen` channel.
   - `user` does not have the `Lid` role.
 - Give `user` the `Lid` role.
-- Send "Welkom `@{user}!" to the `#welkom` channel.
+- Send "Welkom `@{user}`!" to the `#welkom` channel.
 - Send `user` the 'access granted' private message (currently usually done by Marein), followed by a message containing the contents of all of the messages that they sent to the `#voorstellen` channel.
 - Clean the `#voorstellen` channel:
   - Delete all messages by `user` in the `#voorstellen` channel.
