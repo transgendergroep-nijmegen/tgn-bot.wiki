@@ -17,6 +17,10 @@ This command can be used to easily accept a new user onto the server. Upon recei
   - Delete all messages by `user` in the `#voorstellen` channel.
   - Delete all messages prior to the earliest message by a user who does not have the `Lid` role.
 
+### Remind silent user in the `#voorstellen` channel
+
+If a user in the `#voorstellen` channel, who does not have the `Lid` role, is silent for a set amount of time (1 week?), ask this user again to introduce themselves. Possibly do this in batches (check once per day, gather all silent users into one message). Only do this for users who have not said anything at all.
+
 ### Remove silent users from the `#voorstellen` channel
 
 If a user in the `#voorstellen` channel, who does not have the `Lid` role, is silent for a set amount of time (2 weeks?), kick this user with an appropriate kick reason message. Post a message to the channel to log this action. Then, clean the `#voorstellen` channel similar to the `/accept` command.
