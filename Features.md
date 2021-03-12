@@ -21,7 +21,7 @@ This command can be used to easily accept a new user onto the server. Upon recei
 
 If a user in the `#voorstellen` channel, who does not have the `Lid` role, is silent for a set amount of time (2 weeks?), kick this user with an appropriate kick reason message. Post a message to the channel to log this action. Then, clean the `#voorstellen` channel similar to the `/accept` command.
 
-### Post activity schedule at the start of the month
+### Post activity schedule before the start of the month
 
 ### Post activity reminder on the day of the activity
 
