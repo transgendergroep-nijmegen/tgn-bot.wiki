@@ -21,9 +21,9 @@ This command can be used to easily accept a new user onto the server. Upon recei
   - Delete all messages prior to the earliest message sent by, or mentioning, a user who does not have the `Lid` role.
 - Send message in the `#voorstellen` channel to log the acceptance.
 
-### :heavy_check_mark: Help texts
+### Help texts
 
-Send help text on `!help`, on mention and on PM, containing available commands and functionality, and maybe some encouraging fluff text.
+Send help text :heavy_check_mark: on `!help`, on mention and on PM, containing available commands and functionality, and maybe some encouraging fluff text.
 
 ### Remind silent user in the `#voorstellen` channel
 
